@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 360" width="1120" height="360">
+  <rect width="1120" height="360" rx="16" fill="#090b10" stroke="#242a38" stroke-width="2"/>
+  <text x="40" y="44" fill="#f1f5f9" font-family="Inter, Segoe UI, sans-serif" font-size="20" font-weight="800">
+    Stencil Styles &amp; Export Capabilities
+  </text>
+  <text x="40" y="66" fill="#94a3b8" font-family="Inter, Segoe UI, sans-serif" font-size="12.5">
+    Four typographic rendering modes with full original color fidelity, backdrop cutout masks, and transparent exports
+  </text>
+
+  <!-- Card 1: Custom Words -->
+  <rect x="40" y="90" width="245" height="236" rx="12" fill="#10131b" stroke="#323a4f"/>
+  <rect x="54" y="104" width="217" height="132" rx="8" fill="#0b0d12" stroke="#242a38"/>
+  <g font-family="Impact, sans-serif" font-size="17" font-weight="700" text-anchor="middle">
+    <text x="162" y="128" fill="#ff6b6b">L O V E A R T L O V E</text>
+    <text x="162" y="148" fill="#ff9f43">A R T L O V E A R T L</text>
+    <text x="162" y="168" fill="#feca57">O V E A R T L O V E A</text>
+    <text x="162" y="188" fill="#48dbfb">R T L O V E A R T L O</text>
+    <text x="162" y="208" fill="#1dd1a1">V E A R T L O V E A R</text>
+    <text x="162" y="226" fill="#a29bfe">T L O V E A R T L O V</text>
+  </g>
+  <text x="54" y="262" fill="#f1f5f9" font-family="Inter, sans-serif" font-size="14" font-weight="700">Custom Words Mode</text>
+  <text x="54" y="282" fill="#94a3b8" font-family="Inter, sans-serif" font-size="11.5">Fills the photo with your name,</text>
+  <text x="54" y="298" fill="#94a3b8" font-family="Inter, sans-serif" font-size="11.5">phrase, or quote in original colors.</text>
+
+  <!-- Card 2: Density Letters -->
+  <rect x="305" y="90" width="245" height="236" rx="12" fill="#10131b" stroke="#323a4f"/>
+  <rect x="319" y="104" width="217" height="132" rx="8" fill="#0b0d12" stroke="#242a38"/>
+  <g font-family="JetBrains Mono, monospace" font-size="14" font-weight="800" text-anchor="middle">
+    <text x="427" y="128" fill="#6366f1">. : - + X W M W X + - : .</text>
+    <text x="427" y="148" fill="#818cf8">: + X H M N M H X + :</text>
+    <text x="427" y="168" fill="#38bdf8">- X M B Q K Q B M X -</text>
+    <text x="427" y="188" fill="#2dd4bf">+ H N Q A E A Q N H +</text>
+    <text x="427" y="208" fill="#34d399">: X M B K V K B M X :</text>
+    <text x="427" y="226" fill="#a7f3d0">. - + X H M H X + - .</text>
+  </g>
+  <text x="319" y="262" fill="#f1f5f9" font-family="Inter, sans-serif" font-size="14" font-weight="700">Density Letters Mode</text>
+  <text x="319" y="282" fill="#94a3b8" font-family="Inter, sans-serif" font-size="11.5">Maps pixel brightness to letter</text>
+  <text x="319" y="298" fill="#94a3b8" font-family="Inter, sans-serif" font-size="11.5">weights for portrait depth.</text>
+
+  <!-- Card 3: Stencil Cutout -->
+  <rect x="570" y="90" width="245" height="236" rx="12" fill="#10131b" stroke="#323a4f"/>
+  <rect x="584" y="104" width="217" height="132" rx="8" fill="#f6f1e7" stroke="#242a38"/>
+  <g font-family="Impact, sans-serif" font-size="18" font-weight="700" text-anchor="middle">
+    <text x="692" y="132" fill="#1e293b">M W B H K</text>
+    <text x="692" y="156" fill="#e11d48">B K E A X V</text>
+    <text x="692" y="180" fill="#ea580c">H E A X V C T</text>
+    <text x="692" y="204" fill="#0284c7">M W B H K E</text>
+    <text x="692" y="226" fill="#0f766e">W B H K</text>
+  </g>
+  <text x="584" y="262" fill="#f1f5f9" font-family="Inter, sans-serif" font-size="14" font-weight="700">Street Stencil Cutout</text>
+  <text x="584" y="282" fill="#94a3b8" font-family="Inter, sans-serif" font-size="11.5">Posterized ink layers with dark or</text>
+  <text x="584" y="298" fill="#94a3b8" font-family="Inter, sans-serif" font-size="11.5">light backdrop cutout masking.</text>
+
+  <!-- Card 4: Binary / Vector Export -->
+  <rect x="835" y="90" width="245" height="236" rx="12" fill="#10131b" stroke="#323a4f"/>
+  <rect x="849" y="104" width="217" height="132" rx="8" fill="#0b0d12" stroke="#242a38"/>
+  <g font-family="JetBrains Mono, monospace" font-size="15" font-weight="700" text-anchor="middle">
+    <text x="957" y="128" fill="#f43f5e">0 1 1 0 1 0 1 1 0 1 0</text>
+    <text x="957" y="148" fill="#fb923c">1 0 1 1 0 1 1 0 1 0 1</text>
+    <text x="957" y="168" fill="#facc15">1 1 0 1 0 1 0 1 1 0 1</text>
+    <text x="957" y="188" fill="#4ade80">0 1 1 0 1 1 1 0 1 1 0</text>
+    <text x="957" y="208" fill="#38bdf8">1 0 1 1 0 1 0 1 0 1 1</text>
+    <text x="957" y="226" fill="#c084fc">0 1 0 1 1 0 1 1 0 1 0</text>
+  </g>
+  <text x="849" y="262" fill="#f1f5f9" font-family="Inter, sans-serif" font-size="14" font-weight="700">Binary &amp; 4K / SVG Export</text>
+  <text x="849" y="282" fill="#94a3b8" font-family="Inter, sans-serif" font-size="11.5">Download crisp 1600px–4K PNG,</text>
+  <text x="849" y="298" fill="#94a3b8" font-family="Inter, sans-serif" font-size="11.5">infinite vector SVG, or copy text.</text>
+</svg>
