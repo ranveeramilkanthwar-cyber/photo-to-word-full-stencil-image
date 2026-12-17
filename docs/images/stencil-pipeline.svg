@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 380" width="1120" height="380">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090b10"/>
+      <stop offset="100%" stop-color="#111625"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#171b26"/>
+      <stop offset="100%" stop-color="#10131b"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#6366f1"/>
+      <stop offset="50%" stop-color="#ec4899"/>
+      <stop offset="100%" stop-color="#10b981"/>
+    </linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#818cf8"/>
+    </marker>
+  </defs>
+
+  <rect width="1120" height="380" rx="16" fill="url(#bg)" stroke="#242a38" stroke-width="2"/>
+  <text x="40" y="46" fill="#f1f5f9" font-family="Inter, Segoe UI, sans-serif" font-size="22" font-weight="800">
+    Photo-to-Letter Stencil Pipeline
+  </text>
+  <text x="40" y="70" fill="#94a3b8" font-family="Inter, Segoe UI, sans-serif" font-size="13">
+    Client-side HTML5 Canvas + Vector SVG engine — zero server upload, instant color-matched typography
+  </text>
+  <rect x="40" y="84" width="1040" height="3" rx="1.5" fill="url(#accentGrad)"/>
+
+  <!-- Step 1 -->
+  <rect x="40" y="112" width="220" height="220" rx="12" fill="url(#card)" stroke="#323a4f" stroke-width="1.5"/>
+  <circle cx="72" cy="144" r="14" fill="#6366f1"/>
+  <text x="72" y="149" fill="#fff" font-family="Inter, sans-serif" font-size="13" font-weight="700" text-anchor="middle">1</text>
+  <text x="96" y="149" fill="#f1f5f9" font-family="Inter, sans-serif" font-size="15" font-weight="700">Photo Sampling</text>
+  <text x="58" y="182" fill="#94a3b8" font-family="Inter, sans-serif" font-size="12">• Upload, drag-drop, or paste</text>
+  <text x="58" y="204" fill="#94a3b8" font-family="Inter, sans-serif" font-size="12">• Compute charAspect grid</text>
+  <text x="58" y="226" fill="#94a3b8" font-family="Inter, sans-serif" font-size="12">• High-quality box averaging</text>
+  <text x="58" y="248" fill="#94a3b8" font-family="Inter, sans-serif" font-size="12">• Preserves photo proportions</text>
+  <rect x="58" y="274" width="184" height="40" rx="8" fill="#090b10" stroke="#242a38"/>
+  <text x="150" y="299" fill="#a5b4fc" font-family="JetBrains Mono, monospace" font-size="12" text-anchor="middle">buildStencilGrid()</text>
+
+  <line x1="264" y1="222" x2="298" y2="222" stroke="#818cf8" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <!-- Step 2 -->
+  <rect x="304" y="112" width="220" height="220" rx="12" fill="url(#card)" stroke="#323a4f" stroke-width="1.5"/>
+  <circle cx="336" cy="144" r="14" fill="#ec4899"/>
+  <text x="336" y="149" fill="#fff" font-family="Inter, sans-serif" font-size="13" font-weight="700" text-anchor="middle">2</text>
+  <text x="360" y="149" fill="#f1f5f9" font-family="Inter, sans-serif" font-size="15" font-weight="700">Color &amp; Edges</text>
+  <text x="322" y="182" fill="#94a3b8" font-family="Inter, sans-serif" font-size="12">• Exact original RGB match</text>
+  <text x="322" y="204" fill="#94a3b8" font-family="Inter, sans-serif" font-size="12">• Contrast, sat, brightness</text>
+  <text x="322" y="226" fill="#94a3b8" font-family="Inter, sans-serif" font-size="12">• Sobel edge detail boost</text>
+  <text x="322" y="248" fill="#94a3b8" font-family="Inter, sans-serif" font-size="12">• Optional ink quantization</text>
+  <rect x="322" y="274" width="184" height="40" rx="8" fill="#090b10" stroke="#242a38"/>
+  <text x="414" y="299" fill="#f9a8d4" font-family="JetBrains Mono, monospace" font-size="12" text-anchor="middle">RGB + Sobel Edges</text>
+
+  <line x1="528" y1="222" x2="562" y2="222" stroke="#818cf8" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <!-- Step 3 -->
+  <rect x="568" y="112" width="220" height="220" rx="12" fill="url(#card)" stroke="#323a4f" stroke-width="1.5"/>
+  <circle cx="600" cy="144" r="14" fill="#f59e0b"/>
+  <text x="600" y="149" fill="#fff" font-family="Inter, sans-serif" font-size="13" font-weight="700" text-anchor="middle">3</text>
+  <text x="624" y="149" fill="#f1f5f9" font-family="Inter, sans-serif" font-size="15" font-weight="700">Letter Mapping</text>
+  <text x="586" y="182" fill="#94a3b8" font-family="Inter, sans-serif" font-size="12">• Custom Words / Phrase</text>
+  <text x="586" y="204" fill="#94a3b8" font-family="Inter, sans-serif" font-size="12">• Luminance Density Ramp</text>
+  <text x="586" y="226" fill="#94a3b8" font-family="Inter, sans-serif" font-size="12">• Stencil Cutout Masking</text>
+  <text x="586" y="248" fill="#94a3b8" font-family="Inter, sans-serif" font-size="12">• Tone-scaled letter sizes</text>
+  <rect x="586" y="274" width="184" height="40" rx="8" fill="#090b10" stroke="#242a38"/>
+  <text x="678" y="299" fill="#fcd34d" font-family="JetBrains Mono, monospace" font-size="12" text-anchor="middle">StencilCell[] Grid</text>
+
+  <line x1="792" y1="222" x2="826" y2="222" stroke="#818cf8" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <!-- Step 4 -->
+  <rect x="832" y="112" width="248" height="220" rx="12" fill="url(#card)" stroke="#323a4f" stroke-width="1.5"/>
+  <circle cx="864" cy="144" r="14" fill="#10b981"/>
+  <text x="864" y="149" fill="#fff" font-family="Inter, sans-serif" font-size="13" font-weight="700" text-anchor="middle">4</text>
+  <text x="888" y="149" fill="#f1f5f9" font-family="Inter, sans-serif" font-size="15" font-weight="700">Render &amp; Export</text>
+  <text x="850" y="182" fill="#94a3b8" font-family="Inter, sans-serif" font-size="12">• Live Canvas + Split Slider</text>
+  <text x="850" y="204" fill="#94a3b8" font-family="Inter, sans-serif" font-size="12">• PNG Export (up to 4K 3840px)</text>
+  <text x="850" y="226" fill="#94a3b8" font-family="Inter, sans-serif" font-size="12">• True Vector SVG (&lt;text&gt;)</text>
+  <text x="850" y="248" fill="#94a3b8" font-family="Inter, sans-serif" font-size="12">• Copy Plain-Text Grid</text>
+  <rect x="850" y="274" width="212" height="40" rx="8" fill="#090b10" stroke="#242a38"/>
+  <text x="956" y="299" fill="#6ee7b7" font-family="JetBrains Mono, monospace" font-size="12" text-anchor="middle">PNG / SVG / Text</text>
+</svg>
